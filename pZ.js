@@ -3,8 +3,6 @@
 import { IKI_ALLXALL } from "./iki1uc.js";
 
 export function pZ(x){
-
-    // pZ-Zustände
     if(x >= 80) return "pZ#";   // grün
     if(x >= 40) return "pZ°";   // gelb
     return "pZ*";               // rot
@@ -26,6 +24,13 @@ export function pZ_SYSTEM(a, b){
             respo: "pZ*",
             home: "pZ#",
             ort: "pZ#"
+        },
+
+        IONAT: {
+            achse: "Ursprung",
+            marker: "pZ#",
+            pfad: "im Pfad",
+            rolle: "Gegen-Pool"
         },
 
         EVOCHAIN: {
