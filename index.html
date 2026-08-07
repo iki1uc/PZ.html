@@ -8,9 +8,14 @@
 </div>
 
 <script type="module">
-import { pyZ } from "./pyZ.js";
+import { pZ_SYSTEM } from "./pZ.js";
 
 async function run(){
+    const sys = pZ_SYSTEM(12, 7);
+    out.textContent = JSON.stringify(sys, null, 2);
+}
+
+
 
     // Beispielwert – austauschbar
     const x = 12;
