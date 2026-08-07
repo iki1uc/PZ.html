@@ -1,15 +1,18 @@
-# pyZ · TMP-Begründungsmodul
+# pZ · TMP-Begründungsmodul
 
-pyZ ist das universelle TMP-Begründungszeichen.
-Es trägt gelb und rot gleichzeitig, zeigt aber immer nur einen Zustand.
+pZ ist das universelle TMP-Begründungszeichen.
+Es trägt gelb, rot und grün über die Marker:
 
-## Zustände
-- pyZ° = gelb (latent)
-- pyZ* = rot (aktiv)
-- pyZ# = grün (erfüllt)
+- pZ° = gelb (latent)
+- pZ* = rot (aktiv)
+- pZ# = grün (erfüllt)
 
 ## Achse
-gelb → rot → grün
+Breite → Höhe → Tiefe → IONAT
+
+## IONAT
+IONAT ist der Gegen-Pool und Ursprung der Begründungsebene.
+IONAT = pZ# = erfüllt = grün.
 
 ## EVOCHAIN
 UPD → UPG → EVO → REV → GEN → ROOT
