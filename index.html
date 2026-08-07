@@ -1,21 +1,20 @@
-<h1>pyZ · Zustand-Achse · TMP⁴ · ALLXALL</h1>
+<h1>Z · pZ · IONAT · ROMALET</h1>
 
-<button onclick="run()">pyZ ausführen</button>
+<button onclick="run()">RUN pZ SYSTEM</button>
 
 <div class="module">
-    <h2>IONAT · Ursprung · Gegen‑Pool</h2>
-<pre>
-ACHSE: Breite → Höhe → Tiefe → IONAT
-MARKER: pZ#
-ZUSTAND: erfüllt · grün
-PFAD: aktiv · im Pfad
-</pre>
+<h2>pZ · Systemzustand</h2>
+<pre id="out">Warte auf pZ…</pre>
 </div>
 
-
 <div class="module">
-<h2>pyZ · Systemzustand</h2>
-<pre id="out">Warte auf pyZ…</pre>
+<h2>IONAT · Ursprung · Gegen-Pool</h2>
+<pre>
+IONAT = pZ#
+FARBE = grün
+PFAD = im Pfad
+ACHSE = Breite → Höhe → Tiefe → IONAT
+</pre>
 </div>
 
 <script type="module">
@@ -24,39 +23,5 @@ import { pZ_SYSTEM } from "./pZ.js";
 async function run(){
     const sys = pZ_SYSTEM(12, 7);
     out.textContent = JSON.stringify(sys, null, 2);
-}
-
-
-
-    // Beispielwert – austauschbar
-    const x = 12;
-
-    // pyZ ausführen
-    const sys = pyZ(x);
-
-    // Ausgabe strukturieren
-    const out = {
-        Zeichen: "pyZ",
-        Zustand: sys.STATE,
-        Farbe: sys.STATE === "pyZ#" ? "grün"
-              : sys.STATE === "pyZ°" ? "gelb"
-              : "rot",
-
-        TMP4: {
-            lage: sys.TMP.lage,
-            respo: sys.TMP.respo,
-            home: sys.TMP.home,
-            ort: sys.TMP.ort
-        },
-
-        EVOCHAIN: sys.EVOCHAIN,
-        CORE: sys.CORE,
-        QI: sys.QI,
-        RAW: sys.RAW,
-        TMPv: sys.TMPv
-    };
-
-    document.getElementById("out").textContent =
-        JSON.stringify(out, null, 2);
 }
 </script>
