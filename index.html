@@ -1,12 +1,46 @@
-<h1>pyZ · TMP⁴ · ALLXALL CORE</h1>
+<h1>pyZ · Zustand-Achse · TMP⁴ · ALLXALL</h1>
 
-<button onclick="run()">RUN pyZ SYSTEM</button>
+<button onclick="run()">pyZ ausführen</button>
+
+<div class="module">
+<h2>pyZ · Systemzustand</h2>
+<pre id="out">Warte auf pyZ…</pre>
+</div>
 
 <script type="module">
-import { pyZ_SYSTEM } from "./pyZ.js";
+import { pyZ } from "./pyZ.js";
 
 async function run(){
-    const sys = await pyZ_SYSTEM(12, 7);
-    out.textContent = JSON.stringify(sys, null, 2);
+
+    // Beispielwert – austauschbar
+    const x = 12;
+
+    // pyZ ausführen
+    const sys = pyZ(x);
+
+    // Ausgabe strukturieren
+    const out = {
+        Zeichen: "pyZ",
+        Zustand: sys.STATE,
+        Farbe: sys.STATE === "pyZ#" ? "grün"
+              : sys.STATE === "pyZ°" ? "gelb"
+              : "rot",
+
+        TMP4: {
+            lage: sys.TMP.lage,
+            respo: sys.TMP.respo,
+            home: sys.TMP.home,
+            ort: sys.TMP.ort
+        },
+
+        EVOCHAIN: sys.EVOCHAIN,
+        CORE: sys.CORE,
+        QI: sys.QI,
+        RAW: sys.RAW,
+        TMPv: sys.TMPv
+    };
+
+    document.getElementById("out").textContent =
+        JSON.stringify(out, null, 2);
 }
 </script>
