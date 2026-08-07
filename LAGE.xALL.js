@@ -1,1 +1,1 @@
-export const LAGE_xALL = "pyZ-axis";
+export const LAGE_xALL = "pZ-axis";
