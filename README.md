@@ -1,13 +1,18 @@
-# ipT · Identity Processing Terminal
+# pyZ · TMP-Begründungsmodul
 
-ipT ist ein aktiver Knoten im iki1uc‑Netzwerk.  
-Es verarbeitet Interface‑Signale, Response‑Zustände und CORE‑Rückführungen.
+pyZ ist das universelle TMP-Begründungszeichen.
+Es trägt gelb und rot gleichzeitig, zeigt aber immer nur einen Zustand.
 
-## Response Layer
-ipT nutzt die 4u‑Achse:
-OK · NOK · FLOW · BREAK · ECHO · VOID · ROOT
+## Zustände
+- pyZ° = gelb (latent)
+- pyZ* = rot (aktiv)
+- pyZ# = grün (erfüllt)
 
-## Engine
-ULTRA3.0 aktiv  
-SYS‑x stabil  
-PX‑TRIO verbunden
+## Achse
+gelb → rot → grün
+
+## EVOCHAIN
+UPD → UPG → EVO → REV → GEN → ROOT
+
+## Zugehörigkeit
+IKI · iki1uc · ROMALET · ALLXALL · TMP⁴
